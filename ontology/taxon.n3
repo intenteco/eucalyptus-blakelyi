@@ -1,0 +1,21 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/eucalyptus-blakelyi> a eco:WoodyCanopySpecimen ;
+    dct:title "Eucalyptus blakelyi (Blakely's red gum)" ;
+    dwc:scientificName "Eucalyptus blakelyi" ;
+    dwc:vernacularName "Blakely's red gum" ;
+    dwc:order "Myrtales" ;
+    dwc:family "Myrtaceae" ;
+    eco:adultHeightM "20.0"^^xsd:decimal ;
+    eco:canopyWidthM "12.4"^^xsd:decimal ;
+    eco:rootDepthM "3.0"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:swayHz "0.22"^^xsd:decimal ;
+    eco:nonViolent true ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-blakelyi#socket_perch> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-blakelyi#socket_blossom> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-blakelyi#socket_root> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/eucalyptus-blakelyi#socket_inspect> .
