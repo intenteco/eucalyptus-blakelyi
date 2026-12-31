@@ -1,6 +1,13 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/eucalyptus-blakelyi> a eco:WoodyCanopySpecimen ;
-    dct:title "Eucalyptus blakelyi (Blakely's red gum)" ;
-    eco:primaryTaxon <https://ecopunk.org/entity/taxa/eucalyptus-blakelyi#taxon> .
+taxon:eucalyptus-blakelyi-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Eucalyptus blakelyi Maiden Package Index"@en ;
+    dct:subject taxon:eucalyptus-blakelyi ;
+    q42:bundlePath "dist/eucalyptus-blakelyi.hmc" ;
+    q42:primaryContainer "dist/eucalyptus-blakelyi-pbr.10d" ;
+    q42:impostorAtlas "dist/eucalyptus-blakelyi.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .

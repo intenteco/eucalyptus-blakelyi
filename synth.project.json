@@ -3,7 +3,7 @@
   "name": "eucalyptus-blakelyi",
   "domain": "biosphere",
   "work_packet": "TW-25",
-  "entity_iri": "https://ecopunk.org/entity/taxa/eucalyptus-blakelyi",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/eucalyptus-blakelyi",
   "entry_source": "source/eucalyptus-blakelyi.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

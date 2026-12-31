@@ -1,0 +1,246 @@
+{
+  "schema": "webizen.open-master/v1",
+  "taxon_iri": "https://ns.civics.au/entity/taxa/eucalyptus-blakelyi",
+  "scientific_name": "Eucalyptus blakelyi Maiden",
+  "guild": "flora",
+  "source_note": "dual-material bark + foliage branchlets (op=1, ds=True, wind=1) re-compressed to Zlib KTX2 mip pyramids",
+  "human_review_status": "PENDING_HUMAN_REVIEW",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "mesh": {
+    "vertices": 6354,
+    "triangles": 9560,
+    "min_y_m": 0.0,
+    "extents_m": [
+      16.4294,
+      19.7321,
+      15.8432
+    ]
+  },
+  "skeletal_ibms": [
+    {
+      "name": "root_collar",
+      "index": 0,
+      "parent": null,
+      "position_m": [
+        -0.36731,
+        0.39464,
+        0.05678
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.36731,
+        -0.39464,
+        -0.05678,
+        1.0
+      ]
+    },
+    {
+      "name": "trunk_lower",
+      "index": 1,
+      "parent": 0,
+      "position_m": [
+        -0.36731,
+        5.52499,
+        0.05678
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.36731,
+        -5.52499,
+        -0.05678,
+        1.0
+      ]
+    },
+    {
+      "name": "trunk_mid",
+      "index": 2,
+      "parent": 1,
+      "position_m": [
+        -0.36731,
+        10.65535,
+        0.05678
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.36731,
+        -10.65535,
+        -0.05678,
+        1.0
+      ]
+    },
+    {
+      "name": "crown_hub",
+      "index": 3,
+      "parent": 2,
+      "position_m": [
+        -0.36731,
+        15.39106,
+        0.05678
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.36731,
+        -15.39106,
+        -0.05678,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_ne",
+      "index": 4,
+      "parent": 3,
+      "position_m": [
+        3.90434,
+        16.57498,
+        3.85915
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3.90434,
+        -16.57498,
+        -3.85915,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_nw",
+      "index": 5,
+      "parent": 3,
+      "position_m": [
+        -4.63897,
+        16.57498,
+        3.85915
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4.63897,
+        -16.57498,
+        -3.85915,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_se",
+      "index": 6,
+      "parent": 3,
+      "position_m": [
+        3.90434,
+        15.7857,
+        -3.74559
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        -3.90434,
+        -15.7857,
+        3.74559,
+        1.0
+      ]
+    },
+    {
+      "name": "bough_sw",
+      "index": 7,
+      "parent": 3,
+      "position_m": [
+        -4.63897,
+        15.7857,
+        -3.74559
+      ],
+      "inverse_bind_matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        4.63897,
+        -15.7857,
+        3.74559,
+        1.0
+      ]
+    }
+  ],
+  "primary_10d_sha256": "224e5d292cadd972af80c852a1ec1f3d1bc840024bdabf85d6cc200af32fa9ad"
+}

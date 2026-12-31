@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1653184,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-blakelyi\\dist\\eucalyptus-blakelyi.10d",
+    "path": "\\/?/<workspace>/eco-intent/eucalyptus-blakelyi/dist/eucalyptus-blakelyi.10d",
     "sha256": "13eb81ba4792bb293643d0c4ad9b747e4253e2d6d63137e49eaeffd110685e3a"
   },
   "textures": {
