@@ -2,26 +2,26 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      6.887321949005127,
-      18.870336532592773,
-      6.659724235534668
+      6.915566444396973,
+      12.089895248413086,
+      7.209431171417236
     ],
     "bounds_min": [
-      -6.923481464385986,
-      -0.0005163861205801368,
-      -6.7549591064453125
+      -6.711325168609619,
+      0.0,
+      -6.257273197174072
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 38.0418701171875,
+    "camera_distance": 31.96697998046875,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      -0.018079757690429688,
-      9.43490982055664,
-      -0.047617435455322266
+      0.10212063789367676,
+      6.044947624206543,
+      0.47607898712158203
     ],
     "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
-    "holo_segment_count": 51,
+    "holo_segment_count": 31,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -44,7 +44,7 @@
     },
     "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 38.0418701171875,
+    "requested_camera_distance": 31.96697998046875,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,73 +52,73 @@
     "shadows_available": true,
     "tangents": "authored",
     "texture_coordinates": "authored-UV01",
-    "triangle_count": 8986,
-    "vertex_count": 5227,
+    "triangle_count": 4799,
+    "vertex_count": 4861,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 1395968,
+    "bytes": 168640,
     "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-blakelyi\\dist\\eucalyptus-blakelyi-pbr.10d",
-    "sha256": "bd20ddb4d521791f8bd53f8cf3c19c6396a7603a01c401f44a2776e0614b9f0a"
+    "sha256": "aac958a0308139b8680e35f2be2ffc852abd7f8fc48270b7f401a862762a58f6"
   },
   "textures": {
-    "asset_key": "outputs/eucalyptus-blakelyi-pbr.10d",
+    "asset_key": "outputs/eucalyptus-blakelyi-archetype.enriched.10d",
     "auto_discovered": true,
     "hmc_path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-blakelyi\\dist\\eucalyptus-blakelyi.hmc",
-    "hmc_sha256": "e38c2856c78184095c9500eac6027c4cb335257ffadcef84bbfdc64e7dfab0ef",
-    "requested": 0,
-    "resident": 0
+    "hmc_sha256": "42373bcad190b4ead9be22d86a1c944a73e8aefbfc18241dbde7b5c51b504a6e",
+    "requested": 6,
+    "resident": 6
   },
   "views": [
     {
-      "bytes": 705501,
-      "camera_distance_applied": 38.0418701171875,
-      "camera_distance_requested": 38.0418701171875,
+      "bytes": 762390,
+      "camera_distance_applied": 31.96697998046875,
+      "camera_distance_requested": 31.96697998046875,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        -0.018079757690429688,
-        9.43490982055664,
-        -0.047617435455322266
+        0.10212063789367676,
+        6.044947624206543,
+        0.47607898712158203
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 768,
-      "sha256": "ba0647148d76668711e4885673cbe8a04386d591a57bdc73f9693f8f275cd2d0",
+      "sha256": "0da200f032dd5309411976150c384e63d9ed4ff02dcdb723c24a4dd9f7e312a5",
       "width": 768
     },
     {
-      "bytes": 707055,
-      "camera_distance_applied": 38.0418701171875,
-      "camera_distance_requested": 38.0418701171875,
+      "bytes": 760497,
+      "camera_distance_applied": 31.96697998046875,
+      "camera_distance_requested": 31.96697998046875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.018079757690429688,
-        9.43490982055664,
-        -0.047617435455322266
+        0.10212063789367676,
+        6.044947624206543,
+        0.47607898712158203
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 768,
-      "sha256": "c64168358e466a6889f2b8cff9086b61e0ee5b571ab2c6fa25e17c818cd0bada",
+      "sha256": "aea3eb4b4ace22d29dc0527b3f8dcf21a1ea1f09023f48d8d16a2a93e4f51409",
       "width": 768
     },
     {
-      "bytes": 708985,
-      "camera_distance_applied": 38.0418701171875,
-      "camera_distance_requested": 38.0418701171875,
+      "bytes": 758339,
+      "camera_distance_applied": 31.96697998046875,
+      "camera_distance_requested": 31.96697998046875,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.018079757690429688,
-        9.43490982055664,
-        -0.047617435455322266
+        0.10212063789367676,
+        6.044947624206543,
+        0.47607898712158203
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 768,
-      "sha256": "bb1a2800299cdb5a330ae544ff922604167cf49fe1accbdff4255b54b823285a",
+      "sha256": "a179216cafdebec6db864c542a6bd0498e57da11cb1bb9f84233b30df6b43661",
       "width": 768
     }
   ]
