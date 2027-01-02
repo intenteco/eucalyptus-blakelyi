@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 168640,
-    "path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-blakelyi\\dist\\eucalyptus-blakelyi-pbr.10d",
+    "path": "dist/eucalyptus-blakelyi-pbr.10d",
     "sha256": "aac958a0308139b8680e35f2be2ffc852abd7f8fc48270b7f401a862762a58f6"
   },
   "textures": {
     "asset_key": "outputs/eucalyptus-blakelyi-archetype.enriched.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\eucalyptus-blakelyi\\dist\\eucalyptus-blakelyi.hmc",
+    "hmc_path": "dist/eucalyptus-blakelyi.hmc",
     "hmc_sha256": "42373bcad190b4ead9be22d86a1c944a73e8aefbfc18241dbde7b5c51b504a6e",
     "requested": 6,
     "resident": 6
